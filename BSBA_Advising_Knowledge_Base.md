@@ -35,6 +35,7 @@
 - Section 8: MIST
 - Section 9: MKTG
 - Section 10: POMS
+- Section 11: Prerequisite Chains by Pathway (derived from Part B and Part C)
 
 **Part D: Manning Course Schedule (Fall & Spring Offerings)**
 - Section 1: Course Offerings by Semester
@@ -202,16 +203,17 @@ MATH.1210 (Management Precalculus) requires MATH.1115 (Fundamentals of Algebra) 
 
 ### Notes
 
+- **Default rule: NEVER recommend MATH.1115 as the default.** If the student has not completed MATH.1210 and has no transfer/AP equivalent, documented placement or known ALEKS score, recommend **MATH.1210 or MATH.1205**, state that **ALEKS placement is required**, and give BOTH links:
+  - Online students: [ALEKS Math Placement Instructions | Student Resources](https://gps.uml.edu/exams/aleks/)
+  - In-person students: https://www.uml.edu/sciences/mathematics/students/
+- Plan MATH.1115 only when the student's ALEKS score is known to be 0–29 (or the student says they were placed into it).
+- Never assume or invent an ALEKS score.
 - The ALEKS placement option applies **only to Manning School of Business advising**. Do not suggest this placement pathway for non-Manning courses.
 - ALEKS placement is relevant when the student has not completed or is not currently enrolled in MATH.1210 and has no equivalent transfer/AP credit or other documented placement.
-- ALEKS is an option before defaulting to MATH.1115, because MATH.1210 requires an ALEKS score of 30+.
 - A score of **55 or higher** allows direct placement into MATH.1220 and therefore allows the student to skip MATH.1210.
-- A score of **30–54** places the student into MATH.1210.
-- A score of **0–29** places the student into MATH.1115.
-- Do not assume or invent an ALEKS score.
-- If the student has not taken ALEKS or does not know their score, do not assume MATH.1210. Plan MATH.1115 unless the student places into MATH.1210 or higher, and note that an ALEKS score of 30+ would place them into MATH.1210 (55+ into MATH.1220).
-- Testing and placement details are available through UMass Lowell's placement testing information: https://www.uml.edu/orientation/placement-testing/testing-placements.aspx
-- For current students, math placement information is also at: https://www.uml.edu/sciences/mathematics/students/
+- A score of **30–54** places the student into MATH.1210. A score of **0–29** places the student into MATH.1115.
+- MATH.1205: this file has no Part C row for it (title, credits, prerequisites and semesters are not listed). When recommending it, say its prerequisites and availability are not confirmed here and point to Class Search or the advisor.
+- Other testing and placement details: https://www.uml.edu/orientation/placement-testing/testing-placements.aspx
 
 ## Section 4: Concentration Requirements
 
@@ -2745,6 +2747,845 @@ The Course Bucket is a section of the advisement report that holds a student's f
 | POMS.7970 | Managerial Research Seminar | 0 | 1 | Good standing in the BA-PhD program. |
 
 ---
+
+## Section 11: Prerequisite Chains by Pathway (derived from Part B and Part C)
+
+> **How to read this section.** Every prerequisite below comes from Part C (use the dotted code, e.g. ACCT.3100). Never search the web for prerequisites and never say a Part C prerequisite "cannot be verified". **AND** (also written **+**) means ALL listed courses are required. **OR** means EITHER one is enough. "X is required for Y" means X must be completed in an EARLIER term than Y (unless a note says same term is allowed). "Y, which is required for Z" continues the sequence. Read each sequence from left to right. Each pathway shows every sequence twice: first in words, then as a compact chain with ">" (A > B means A is required for B; e.g. MIST - MIST.2010 > MIST.3030 OR MIST.3050 > MIST.4020). A "C or higher" note applies to the course named in the note. Capstone: **MGMT.4900 OR ENTR.4960** (either one, in both the Fall 2026+ and Prior pathways). Statistics before POMS.2010: Fall 2026+ uses MATH.2830; Prior pathways use ECON.2110 OR MATH.2830.
+
+### Accounting
+
+#### Accounting — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3200, which is required for ACCT.3300, which is required for ACCT.4010.
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3200, which is required for ACCT.3030.
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3200, which is required for ACCT.4210.
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3210.
+- ACCT.2010 is required for ACCT.2020, which is required for ACCT.4310.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3200 > ACCT.3300 > ACCT.4010
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3200 > ACCT.3030
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3200 > ACCT.4210
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3210
+- ACCT - ACCT.2010 > ACCT.2020 > ACCT.4310
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- ACCT.2010 is required for: ACCT.2020, ACCT.3100, FINA.3010.
+- ACCT.3100 is required for: ACCT.3200, ACCT.3210, ACCT.3300.
+- ACCT.3200 is required for: ACCT.3030, ACCT.3300, ACCT.4210.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- ACCT.3100 requires: ACCT.2010. ACCT.2020 must be completed before OR taken in the same term.
+- ACCT.3200 requires: ACCT.3100. C or higher required in ACCT.3100.
+- ACCT.3210 requires: ACCT.3010 OR ACCT.3100. C or higher required.
+- ACCT.3030 requires: (ACCT.3020 OR ACCT.3200) AND MIST.2010.
+- ACCT.3300 requires: ACCT.3100 AND ACCT.3200. C or higher required in both.
+- ACCT.4310 requires: ACCT.2020.
+- MGMT.3800 requires: MGMT.3010.
+- ACCT.4210 requires: ACCT.3020 OR ACCT.3200. C or higher required; ACCT.3030 must be taken in the same term OR earlier (co-requisite).
+- ACCT.4010 requires: ACCT.3020 OR ACCT.3300. C or better required.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Accounting — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3200, which is required for ACCT.3300, which is required for ACCT.4010.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3200, which is required for ACCT.3030.
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3200, which is required for ACCT.4210.
+- ACCT.2010 is required for ACCT.3100, which is required for ACCT.3210.
+- ACCT.2010 is required for ACCT.2020, which is required for ACCT.4310.
+- MATH.1210 is required for MATH.1220.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3200 > ACCT.3300 > ACCT.4010
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3200 > ACCT.3030
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3200 > ACCT.4210
+- ACCT - ACCT.2010 > ACCT.3100 > ACCT.3210
+- ACCT - ACCT.2010 > ACCT.2020 > ACCT.4310
+- MATH - MATH.1210 > MATH.1220
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- ACCT.2010 is required for: ACCT.2020, ACCT.3100, FINA.3010.
+- ACCT.3100 is required for: ACCT.3200, ACCT.3210, ACCT.3300.
+- ACCT.3200 is required for: ACCT.3030, ACCT.3300, ACCT.4210.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- ACCT.3100 requires: ACCT.2010. ACCT.2020 must be completed before OR taken in the same term.
+- ACCT.3200 requires: ACCT.3100. C or higher required in ACCT.3100.
+- ACCT.3210 requires: ACCT.3010 OR ACCT.3100. C or higher required.
+- ACCT.3030 requires: (ACCT.3020 OR ACCT.3200) AND MIST.2010.
+- ACCT.3300 requires: ACCT.3100 AND ACCT.3200. C or higher required in both.
+- ACCT.4310 requires: ACCT.2020.
+- MGMT.3800 requires: MGMT.3010.
+- ACCT.4210 requires: ACCT.3020 OR ACCT.3200. C or higher required; ACCT.3030 must be taken in the same term OR earlier (co-requisite).
+- ACCT.4010 requires: ACCT.3020 OR ACCT.3300. C or better required.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Analytics and Operations Management
+
+#### Analytics and Operations Management — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4020.
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4030.
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4010.
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4040.
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- POMS - MATH.2830 > POMS.2010 > POMS.3010 > POMS.4020
+- POMS - MATH.2830 > POMS.2010 > POMS.3010 > POMS.4030
+- POMS - MATH.2830 > POMS.2010 > POMS.3010 > POMS.4010
+- POMS - MATH.2830 > POMS.2010 > POMS.3010 > POMS.4040
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- POMS.3010 is required for: MGMT.4900 OR ENTR.4960, POMS.4010, POMS.4020, POMS.4030, POMS.4040.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- POMS.4020 requires: POMS.3010.
+- POMS.4030 requires: POMS.3010.
+- POMS.4010 requires: POMS.3010.
+- POMS.4040 requires: POMS.3010.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Analytics and Operations Management — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4020.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4030.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4010.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4040.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4020
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4030
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4010
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4040
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- POMS.3010 is required for: MGMT.4900 OR ENTR.4960, POMS.4010, POMS.4020, POMS.4030, POMS.4040.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- POMS.4020 requires: POMS.3010.
+- POMS.4030 requires: POMS.3010.
+- POMS.4010 requires: POMS.3010.
+- POMS.4040 requires: POMS.3010.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Entrepreneurship
+
+#### Entrepreneurship — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for ACCT.2020.
+- ENTR.3000 is required for ENTR.3620.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- ACCT - ACCT.2010 > ACCT.2020
+- ENTR - ENTR.3000 > ENTR.3620
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- ENTR.3000 requires: Sophomore level or higher.
+- ENTR.3620 requires: ENTR.3000.
+- ENTR.4630 requires: Junior level or higher OR Instructor permission.
+- ENTR.3610 requires: Junior level or higher OR Instructor permission.
+- ENTR.4640 requires: Junior level or higher OR Instructor permission.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Entrepreneurship — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- ENTR.3000 is required for ENTR.3620.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- ENTR - ENTR.3000 > ENTR.3620
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- ENTR.3000 requires: Sophomore level or higher.
+- ENTR.3620 requires: ENTR.3000.
+- ENTR.4630 requires: Junior level or higher OR Instructor permission.
+- ENTR.3610 requires: Junior level or higher OR Instructor permission.
+- ENTR.4640 requires: Junior level or higher OR Instructor permission.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Finance
+
+#### Finance — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ECON.2010 is required for FINA.3010, which is required for FINA.3310.
+- ECON.2010 is required for FINA.3010, which is required for FINA.3110.
+- ECON.2010 is required for FINA.3010 OR FINA.3210, which is required for FINA.4410.
+- ECON.2010 is required for FINA.3010, which is required for FINA.4910.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- FINA - ECON.2010 > FINA.3010 > FINA.3310
+- FINA - ECON.2010 > FINA.3010 > FINA.3110
+- FINA - ECON.2010 > FINA.3010 OR FINA.3210 > FINA.4410
+- FINA - ECON.2010 > FINA.3010 > FINA.4910
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- FINA.3010 is required for: FINA.3110, FINA.3310, FINA.4410, FINA.4910, MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010, FINA.3210.
+- ECON.2010 is required for: FINA.3010, FINA.3210.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- FINA.3210 requires: ECON.2010 AND ACCT.2010. Also requires the COM filter courses.
+- FINA.3310 requires: FINA.3010.
+- FINA.3110 requires: FINA.3010.
+- FINA.4410 requires: FINA.3010 OR FINA.3210.
+- MGMT.3800 requires: MGMT.3010.
+- FINA.4910 requires: FINA.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Finance — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ECON.2010 is required for FINA.3010, which is required for FINA.3310.
+- ECON.2010 is required for FINA.3010, which is required for FINA.3110.
+- ECON.2010 is required for FINA.3010 OR FINA.3210, which is required for FINA.4410.
+- ECON.2010 is required for FINA.3010, which is required for FINA.4910.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- FINA - ECON.2010 > FINA.3010 > FINA.3310
+- FINA - ECON.2010 > FINA.3010 > FINA.3110
+- FINA - ECON.2010 > FINA.3010 OR FINA.3210 > FINA.4410
+- FINA - ECON.2010 > FINA.3010 > FINA.4910
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- FINA.3010 is required for: FINA.3110, FINA.3310, FINA.4410, FINA.4910, MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010, FINA.3210.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ECON.2010 is required for: FINA.3010, FINA.3210.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- FINA.3210 requires: ECON.2010 AND ACCT.2010. Also requires the COM filter courses.
+- FINA.3310 requires: FINA.3010.
+- FINA.3110 requires: FINA.3010.
+- FINA.4410 requires: FINA.3010 OR FINA.3210.
+- MGMT.3800 requires: MGMT.3010.
+- FINA.4910 requires: FINA.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### International Business
+
+#### International Business — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4020.
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ECON.2010 is required for FINA.3010, which is required for FINA.4910.
+- ACCT.2010 is required for ACCT.2020.
+- MKTG.2010 is required for MKTG.4120.
+- MGMT.3010 is required for MGMT.4350.
+- MGMT.3010 is required for MGMT.4400.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- POMS - MATH.2830 > POMS.2010 > POMS.3010 > POMS.4020
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- FINA - ECON.2010 > FINA.3010 > FINA.4910
+- ACCT - ACCT.2010 > ACCT.2020
+- MKTG - MKTG.2010 > MKTG.4120
+- MGMT - MGMT.3010 > MGMT.4350
+- MGMT - MGMT.3010 > MGMT.4400
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- MGMT.3010 is required for: MGMT.3800, MGMT.4350, MGMT.4400, MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MKTG.2010 is required for: MGMT.4900 OR ENTR.4960, MKTG.4120.
+- POMS.3010 is required for: MGMT.4900 OR ENTR.4960, POMS.4020.
+- FINA.3010 is required for: FINA.4910, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- MGMT.3010 requires: Junior standing.
+- POMS.3010 requires: POMS.2010.
+- MKTG.4120 requires: MKTG.2010.
+- MGMT.4350 requires: MGMT.3010.
+- MGMT.4400 requires: MGMT.3010.
+- POMS.4020 requires: POMS.3010.
+- MGMT.3800 requires: MGMT.3010.
+- FINA.4910 requires: FINA.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### International Business — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4020.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ECON.2010 is required for FINA.3010, which is required for FINA.4910.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MKTG.2010 is required for MKTG.4120.
+- MGMT.3010 is required for MGMT.4350.
+- MGMT.3010 is required for MGMT.4400.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4020
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- FINA - ECON.2010 > FINA.3010 > FINA.4910
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MKTG - MKTG.2010 > MKTG.4120
+- MGMT - MGMT.3010 > MGMT.4350
+- MGMT - MGMT.3010 > MGMT.4400
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- MGMT.3010 is required for: MGMT.3800, MGMT.4350, MGMT.4400, MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MKTG.2010 is required for: MGMT.4900 OR ENTR.4960, MKTG.4120.
+- POMS.3010 is required for: MGMT.4900 OR ENTR.4960, POMS.4020.
+- FINA.3010 is required for: FINA.4910, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- MGMT.3010 requires: Junior standing.
+- POMS.3010 requires: POMS.2010.
+- MKTG.4120 requires: MKTG.2010.
+- MGMT.4350 requires: MGMT.3010.
+- MGMT.4400 requires: MGMT.3010.
+- POMS.4020 requires: POMS.3010.
+- MGMT.3800 requires: MGMT.3010.
+- FINA.4910 requires: FINA.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Management
+
+#### Management — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3100.
+- MGMT.3010 is required for MGMT.4100.
+- MGMT.3010 is required for MGMT.3800.
+- MGMT.3010 is required for MGMT.4150.
+- MGMT.3010 is required for MGMT.4200.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3100
+- MGMT - MGMT.3010 > MGMT.4100
+- MGMT - MGMT.3010 > MGMT.3800
+- MGMT - MGMT.3010 > MGMT.4150
+- MGMT - MGMT.3010 > MGMT.4200
+
+**Take these early (each is required for several courses):**
+
+- MGMT.3010 is required for: MGMT.3100, MGMT.3800, MGMT.4100, MGMT.4150, MGMT.4200, MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- MGMT.3010 requires: Junior standing.
+- POMS.3010 requires: POMS.2010.
+- MGMT.3100 requires: MGMT.3010.
+- MGMT.4100 requires: MGMT.3010.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4150 requires: MGMT.3010.
+- MGMT.4200 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Management — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4040.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3100.
+- MGMT.3010 is required for MGMT.4100.
+- MGMT.3010 is required for MGMT.3800.
+- MGMT.3010 is required for MGMT.4150.
+- MGMT.3010 is required for MGMT.4200.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4040
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3100
+- MGMT - MGMT.3010 > MGMT.4100
+- MGMT - MGMT.3010 > MGMT.3800
+- MGMT - MGMT.3010 > MGMT.4150
+- MGMT - MGMT.3010 > MGMT.4200
+
+**Take these early (each is required for several courses):**
+
+- MGMT.3010 is required for: MGMT.3100, MGMT.3800, MGMT.4100, MGMT.4150, MGMT.4200, MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- POMS.3010 is required for: MGMT.4900 OR ENTR.4960, POMS.4040.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- MGMT.3010 requires: Junior standing.
+- POMS.3010 requires: POMS.2010.
+- MGMT.3100 requires: MGMT.3010.
+- MGMT.4100 requires: MGMT.3010.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4150 requires: MGMT.3010.
+- POMS.4040 requires: POMS.3010.
+- MGMT.4200 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Management Information Systems
+
+#### Management Information Systems — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MIST.2010 is required for MIST.3030 OR MIST.3050, which is required for MIST.4020.
+- ACCT.2010 is required for ACCT.2020.
+- MIST.2010 is required for MIST.3040.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MIST - MIST.2010 > MIST.3030 OR MIST.3050 > MIST.4020
+- ACCT - ACCT.2010 > ACCT.2020
+- MIST - MIST.2010 > MIST.3040
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- MIST.2010 is required for: MIST.3030, MIST.3040, MIST.3050.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- MIST.3050 requires: MIST.2010.
+- MGMT.3010 requires: Junior standing.
+- POMS.3010 requires: POMS.2010.
+- MIST.3030 requires: MIST.2010.
+- MIST.3040 requires: MIST.2010.
+- MGMT.3800 requires: MGMT.3010.
+- MIST.4020 requires: MIST.3030 OR MIST.3050.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Management Information Systems — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MIST.2010 is required for MIST.3030 OR MIST.3050, which is required for MIST.4020.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MIST.2010 is required for MIST.3040.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MIST - MIST.2010 > MIST.3030 OR MIST.3050 > MIST.4020
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MIST - MIST.2010 > MIST.3040
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- MIST.2010 is required for: MIST.3030, MIST.3040, MIST.3050.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- MIST.3050 requires: MIST.2010.
+- MGMT.3010 requires: Junior standing.
+- POMS.3010 requires: POMS.2010.
+- MIST.3030 requires: MIST.2010.
+- MIST.3040 requires: MIST.2010.
+- MGMT.3800 requires: MGMT.3010.
+- MIST.4020 requires: MIST.3030 OR MIST.3050.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Marketing
+
+#### Marketing — Fall 2026+
+
+**Required-for sequences (in words):**
+
+- MATH.2830 is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- ACCT.2010 is required for ACCT.2020.
+- MKTG.2010 is required for MKTG.3130.
+- MKTG.2010 is required for MKTG.3150.
+- MKTG.2010 is required for MKTG.4120.
+- MGMT.3010 is required for MGMT.3800.
+- MKTG.2010 is required for MKTG.4110.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- ACCT - ACCT.2010 > ACCT.2020
+- MKTG - MKTG.2010 > MKTG.3130
+- MKTG - MKTG.2010 > MKTG.3150
+- MKTG - MKTG.2010 > MKTG.4120
+- MGMT - MGMT.3010 > MGMT.3800
+- MKTG - MKTG.2010 > MKTG.4110
+
+**Take these early (each is required for several courses):**
+
+- MKTG.2010 is required for: MGMT.4900 OR ENTR.4960, MKTG.3130, MKTG.3150, MKTG.4110, MKTG.4120.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred, not required).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- MKTG.3130 requires: MKTG.2010. Also requires the COM filter courses.
+- MKTG.3150 requires: MKTG.2010. Also requires the COM filter courses.
+- MKTG.4120 requires: MKTG.2010.
+- MGMT.3800 requires: MGMT.3010.
+- MKTG.4110 requires: MKTG.2010. Also requires the COM filter courses.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires MATH.2830. Either capstone course satisfies the requirement.
+
+#### Marketing — Prior (Before Fall 2026)
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MKTG.2010 is required for MKTG.3130.
+- MKTG.2010 is required for MKTG.3150.
+- MKTG.2010 is required for MKTG.4120.
+- MGMT.3010 is required for MGMT.3800.
+- MKTG.2010 is required for MKTG.4110.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MKTG - MKTG.2010 > MKTG.3130
+- MKTG - MKTG.2010 > MKTG.3150
+- MKTG - MKTG.2010 > MKTG.4120
+- MGMT - MGMT.3010 > MGMT.3800
+- MKTG - MKTG.2010 > MKTG.4110
+
+**Take these early (each is required for several courses):**
+
+- MKTG.2010 is required for: MGMT.4900 OR ENTR.4960, MKTG.3130, MKTG.3150, MKTG.4110, MKTG.4120.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- MKTG.3130 requires: MKTG.2010. Also requires the COM filter courses.
+- MKTG.3150 requires: MKTG.2010. Also requires the COM filter courses.
+- MKTG.4120 requires: MKTG.2010.
+- MGMT.3800 requires: MGMT.3010.
+- MKTG.4110 requires: MKTG.2010. Also requires the COM filter courses.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
+### Supply Chain & Operations Management
+
+#### Supply Chain & Operations Management — Prior (Before Fall 2026) only
+
+**Required-for sequences (in words):**
+
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4020.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4030.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4010.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for POMS.4040.
+- MATH.1210 is required for ECON.2110 OR MATH.2830, which is required for POMS.2010, which is required for POMS.3010, which is required for MGMT.4900 OR ENTR.4960.
+- MATH.1210 is required for MATH.1220.
+- ACCT.2010 is required for ACCT.2020.
+- MGMT.3010 is required for MGMT.3800.
+
+**Compact chains (department - sequence; ">" means "is required for"):**
+
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4020
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4030
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4010
+- POMS - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > POMS.4040
+- CAPSTONE - MATH.1210 > ECON.2110 OR MATH.2830 > POMS.2010 > POMS.3010 > MGMT.4900 OR ENTR.4960
+- MATH - MATH.1210 > MATH.1220
+- ACCT - ACCT.2010 > ACCT.2020
+- MGMT - MGMT.3010 > MGMT.3800
+
+**Take these early (each is required for several courses):**
+
+- POMS.3010 is required for: MGMT.4900 OR ENTR.4960, POMS.4010, POMS.4020, POMS.4030, POMS.4040.
+- MATH.1210 is required for: ECON.2110, MATH.1220.
+- ACCT.2010 is required for: ACCT.2020, FINA.3010.
+- MGMT.3010 is required for: MGMT.3800, MGMT.4900 OR ENTR.4960.
+
+**Requirements for each course (AND = all required, OR = either one):**
+
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1220 requires: MATH.1210 OR equivalent placement.
+- ECON.2110 requires: MATH.1210 OR equivalent placement.
+- MKTG.2100 requires: ENGL.1020. Business majors.
+- ACCT.2020 requires: ACCT.2010.
+- POMS.2010 requires: ECON.2110 OR MATH.2830. MATH.2830 has no prerequisite (MATH.1210 first is preferred).
+- MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
+- FINA.3010 requires: ECON.2010 AND ACCT.2010.
+- POMS.3010 requires: POMS.2010.
+- MGMT.3010 requires: Junior standing.
+- POMS.4020 requires: POMS.3010.
+- POMS.4030 requires: POMS.3010.
+- POMS.4010 requires: POMS.3010.
+- POMS.4040 requires: POMS.3010.
+- MGMT.3800 requires: MGMT.3010.
+- MGMT.4900 OR ENTR.4960 requires: FINA.3010 AND MKTG.2010 AND POMS.3010 AND MGMT.3010 AND Senior level (84+ credits). POMS.3010 requires POMS.2010, which requires ECON.2110 OR MATH.2830. Either capstone course satisfies the requirement.
+
 
 # Part D: Manning Course Schedule (Fall & Spring Offerings)
 
