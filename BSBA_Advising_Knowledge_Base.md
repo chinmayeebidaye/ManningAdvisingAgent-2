@@ -1,6 +1,6 @@
 # Manning School of Business — BSBA Advising Knowledge Base
 
-> Single consolidated knowledge file, organized into Part A–D. Part A = program requirements, Part B = degree pathways, Part C = course prerequisites, Part D = course schedule. Sections are numbered within each Part (e.g. Part A Section 4, Part C Section 1) — reference them as "Part X, Section N" or "Part X §N" from agent instructions.
+> Single consolidated knowledge file, organized into Part A–E. Part A = program requirements, Part B = degree pathways, Part C = course prerequisites, Part D = course schedule, Part E = frequently asked questions. Sections are numbered within each Part (e.g. Part A Section 4, Part C Section 1) — reference them as "Part X, Section N" or "Part X §N" from agent instructions.
 
 ## Master Index
 
@@ -230,9 +230,9 @@ The actual concentration name(s) appear as bold headers in the body of the repor
 Step 3: Parse joined headers
 For each header found:
 Strip the "MANNING" prefix and "CONCENTRATION" suffix.
-Do not split on "AND": "Analytics and Operations Management" contains "and" in its own name. Instead, scan the remaining text for the official names below, longest name first, removing each name from the text once it is found: Analytics and Operations Management; Management Information Systems; International Business; Entrepreneurship; Accounting; Marketing; Finance; Management. (Longest-first keeps Management Information Systems and Analytics and Operations Management from being read as Management.)
+Protect the single names "Analytics and Operations Management" and "Supply Chain & Operations Management" (the same concentration): the "and" or "&" inside them is part of the name, not a separator. Then SPLIT the rest of the header at every AND, &, /, + and comma. Each piece is ONE concentration and must match one of the official names below (Management Information Systems, International Business, Entrepreneurship, Accounting, Marketing, Finance, Management). Examples: "MANAGEMENT AND INTERNATIONAL BUSINESS" = Management + International Business (two concentrations); "ACCOUNTING AND MANAGEMENT INFORMATION SYSTEMS" = Accounting + Management Information Systems (two); "MANAGEMENT INFORMATION SYSTEMS" alone = one. Never report fewer concentrations than the pieces a header holds.
 Legacy name: "Supply Chain" or "Supply Chain & Operations Management" is the Prior-era name for Analytics and Operations Management (same POMS.4010, POMS.4020, POMS.4030, POMS.4040 and POMS elective block). Count it as Analytics and Operations Management, never as a third concentration.
-Any leftover text that is not a separator (AND, &, /, +, comma) is an unrecognized fragment: flag it and ask the student.
+Any piece that does not match an official name is an unrecognized fragment: flag it and ask the student.
 
 **Official Concentration List:**
 1. Accounting
@@ -2785,7 +2785,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -2838,7 +2838,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -2891,7 +2891,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -2939,7 +2939,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -2981,7 +2981,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -3023,7 +3023,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -3074,7 +3074,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -3124,7 +3124,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -3178,7 +3178,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -3231,7 +3231,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -3280,7 +3280,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -3330,7 +3330,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -3376,7 +3376,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -3420,7 +3420,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -3469,7 +3469,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - MKTG.2100 requires: ENGL.1020. Business majors.
 - ACCT.2020 requires: ACCT.2010.
@@ -3517,7 +3517,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - MKTG.2010 requires: ENGL.1010 OR ENGL.1020 OR HONR.1100.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
@@ -3569,7 +3569,7 @@ The Course Bucket is a section of the advisement report that holds a student's f
 
 **Requirements for each course (AND = all required, OR = either one):**
 
-- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+.
+- MATH.1210 requires: MATH.1115 OR ALEKS placement score of 30+. ALEKS placement is required; never default to MATH.1115 (see Part A Section 3).
 - MATH.1220 requires: MATH.1210 OR equivalent placement.
 - ECON.2110 requires: MATH.1210 OR equivalent placement.
 - MKTG.2100 requires: ENGL.1020. Business majors.
@@ -3864,7 +3864,7 @@ Pathways are built around about 15-16 credits a semester, and you can register f
 
 **Agent notes (internal):**
 Students may register for a maximum of 20 credits in a Fall or Spring semester. When building or adjusting a plan, never put more than 20 credits in a term and never suggest adding a course that would take a term over 20 (a term already at 18 credits has no room for another 3-credit course). Do not suggest a petition to exceed 20 as a planning option; if the student asks, tell them the limit is 20 and refer them to their advisor. If the plan cannot fit, move the course to another term or flag a possible graduation delay.
-Never promise approval. When planning, stay within the 15-18 credit guidance in the main instructions.
+Never promise approval. When planning, follow the credit-load rule in the main instructions (default 15 credits per term; 18 only if the student's usual load is 18; never above 20).
 
 ### E.6 How many credits make me a full-time student?
 
@@ -4245,6 +4245,3 @@ Please contact the Dean of Students' Office (2nd floor of University Crossing). 
 
 **Answer:**
 Register with Disability Services through the Accommodate platform (https://www.uml.edu/student-services/disability/students/how-to-register.aspx). Once registered, request your accommodation letters each semester (https://www.uml.edu/student-services/disability/students/semester-request.aspx), then tell each instructor as early as possible. Contact: disability@uml.edu or 978-934-4574.
-
-**Agent notes (internal):**
-If the student's report shows an overall GPA above 3.0 and open elective slots, mention that 4+1 courses may be possible and suggest speaking with the contacts above. Do not state the official eligibility GPA; send the student to the program page.
